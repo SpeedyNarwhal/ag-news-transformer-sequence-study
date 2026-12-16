@@ -1,0 +1,7 @@
+numpy
+pandas
+matplotlib
+torch>=2.3
+transformers
+datasets
+jupyter
